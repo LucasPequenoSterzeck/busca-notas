@@ -1,0 +1,8 @@
+{
+  "name": "busca-notas",
+  "version": "0.1.0",
+  "description": "Busca termos em anotações Markdown pelo terminal",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" }
+}
